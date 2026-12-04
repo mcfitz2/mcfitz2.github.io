@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>superior: completing sign-in</title>
+<meta name="referrer" content="no-referrer"></head>
+<body style="font-family: system-ui, sans-serif; max-width: 40rem; margin: 3rem auto; padding: 0 1rem">
+<p>Completing sign-in for superior&hellip;</p>
+<script>
+  // Providers that require an https redirect URI (e.g. Wahoo) send the
+  // authorization response here; forward it unchanged to the superior-auth
+  // command listening on this machine. Nothing is stored or sent elsewhere.
+  location.replace("http://localhost:8799/callback" + location.search);
+</script>
+<noscript>JavaScript is needed to hand the sign-in back to superior-auth.</noscript>
+</body>
+</html>
